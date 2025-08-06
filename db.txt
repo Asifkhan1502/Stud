@@ -1,0 +1,10 @@
+create database studentdb;
+	
+use studentdb;
+create table student(
+id int auto_increment primary key,
+name varchar(100),
+email varchar(100),
+course varchar(100));
+select * from student;
+insert into student (name,email,course) values ("asif","asif1202khan@gmail.com","pg-dac");
